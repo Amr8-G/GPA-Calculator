@@ -1,0 +1,1 @@
+A responsive web application built with JavaScript and Bootstrap 5 to help students calculate their academic GPA dynamically. It features a real-time calculation engine and a mobile-friendly interface for seamless user experience.
